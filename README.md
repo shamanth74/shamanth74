@@ -7,12 +7,13 @@ Information Science & Engineering student at VVCE, Mysuru. I build backend and A
 - **[taxlot](https://github.com/shamanth74/taxlot)** – A Go-based backend application focused on tax lot tracking and portfolio management, built with clean architecture and scalable design principles.· GO,SqlLite
 
 ## Tech Stack
-**Languages:** Java, JavaScript, TypeScript
-**Backend & Web:** Node.js, Express, React, REST APIs
-**Databases:** PostgreSQL, MongoDB
-**AI:** RAG, vector databases, FAISS
-**Tools:** Git, GitHub
-**Fundamentals:** DSA, OOP, DBMS
+
+- **Languages:** Java, JavaScript, TypeScript
+- **Backend & Web:** Node.js, Express, React, REST APIs
+- **Databases:** PostgreSQL, MongoDB
+- **AI:** RAG, vector databases, FAISS
+- **Tools:** Git, GitHub
+- **Fundamentals:** DSA, OOP, DBMS
 
 ## Problem Solving
 300+ DSA problems solved · [TakeUForward profile](https://takeuforward.org/profile/shamanth74)
